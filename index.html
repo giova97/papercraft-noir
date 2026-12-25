@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Expediente 0214 · papercraft noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Oswald:wght@500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app" aria-label="Escena 3D de papel: habitación de hotel ficticia, de noche, con cinta policial"></div>
+
+  <header class="tag">
+    <p class="stamp">Caso ficticio</p>
+    <h1 id="title">Expediente 0214</h1>
+    <p id="subtitle">La habitación del hotel Mirador</p>
+    <p class="shot">Plano: <span id="shot-name">Plano general</span></p>
+  </header>
+
+  <nav class="bar" aria-label="Controles de la escena">
+    <div class="group" role="group" aria-label="Planos de cámara">
+      <button data-shot="general" aria-pressed="true"><kbd>1</kbd>General</button>
+      <button data-shot="pistas" aria-pressed="false"><kbd>2</kbd>Pistas</button>
+      <button data-shot="detective" aria-pressed="false"><kbd>3</kbd>Detective</button>
+      <button data-shot="tablon" aria-pressed="false"><kbd>4</kbd>Tablón</button>
+      <button data-shot="ventana" aria-pressed="false"><kbd>5</kbd>Ventana</button>
+      <button id="tour" aria-pressed="true" class="accent">Recorrido</button>
+    </div>
+    <div class="group" role="group" aria-label="Efectos">
+      <button data-fx="rain">Lluvia</button>
+      <button id="bolt">Rayo</button>
+      <button data-fx="swing">Bombilla</button>
+      <button data-fx="grain">Grano</button>
+      <button data-fx="letterbox">Cine 2.39</button>
+      <button id="rec">Grabar 10 s</button>
+    </div>
+  </nav>
+
+  <div id="loader">
+    <p class="stamp">Montando el diorama</p>
+    <div class="track"><div id="load-bar"></div></div>
+    <p id="load-label">Cortando papel…</p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

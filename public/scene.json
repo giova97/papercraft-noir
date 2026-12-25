@@ -1,0 +1,33 @@
+{
+  "_info": "Manifiesto de la escena. Cada capa es un recorte de papel. Si 'src' apunta a un PNG con transparencia (por ejemplo uno generado con fal), se usa ese PNG; si no existe o está vacío, se dibuja la versión procedural indicada en 'procedural'. Unidades en metros de escena; el suelo está en y = -3.",
+  "title": "Expediente 0214",
+  "subtitle": "La habitación del hotel Mirador",
+  "floorY": -3,
+  "layers": [
+    { "id": "cielo",        "procedural": "sky",        "src": "", "position": [0, 1.5, -8],    "size": [30, 16], "edge": 0,  "cast": false, "receive": false, "glow": 0.55 },
+    { "id": "pared",        "procedural": "wall",       "src": "", "position": [0, 1.2, -4.6],  "size": [26, 13], "edge": 5 },
+    { "id": "suelo",        "procedural": "floor",      "src": "", "position": [0, -3, -0.2],   "size": [26, 9.2], "kind": "floor", "edge": 0 },
+
+    { "id": "reloj",        "procedural": "clock",      "src": "", "position": [-1.3, 3.0, -4.35], "size": [1.1, 1.1], "edge": 10, "rotation": [0, 0, -4] },
+    { "id": "tablon",       "procedural": "corkboard",  "src": "", "position": [-4.4, 1.0, -4.3],  "size": [4.2, 3.0], "edge": 10, "rotation": [0, 0, 1.5] },
+    { "id": "archivador",   "procedural": "cabinet",    "src": "", "position": [-8.0, 0, -3.7],    "size": [1.9, 3.2], "onFloor": true, "edge": 10 },
+    { "id": "perchero",     "procedural": "coatrack",   "src": "", "position": [7.6, 0, -3.5],     "size": [1.5, 4.1], "onFloor": true, "edge": 10, "flutter": { "type": "hang", "amp": 0.05, "speed": 0.9 } },
+
+    { "id": "escritorio",   "procedural": "desk",       "src": "", "position": [4.4, 0, -2.0],     "size": [4.6, 3.0], "onFloor": true, "edge": 12, "light": { "type": "lamp", "offset": [-1.55, 0.95, 0.35] } },
+    { "id": "silla",        "procedural": "chair",      "src": "", "position": [-0.9, 0, -1.0],    "size": [2.0, 1.4], "onFloor": true, "edge": 12, "rotation": [0, 0, 0] },
+
+    { "id": "marcador-1",   "procedural": "marker:1",   "src": "", "position": [-2.6, 0, 0.6],     "size": [0.42, 0.42], "onFloor": true, "edge": 14 },
+    { "id": "marcador-2",   "procedural": "marker:2",   "src": "", "position": [0.4, 0, 1.4],      "size": [0.42, 0.42], "onFloor": true, "edge": 14 },
+    { "id": "marcador-3",   "procedural": "marker:3",   "src": "", "position": [3.0, 0, 0.5],      "size": [0.42, 0.42], "onFloor": true, "edge": 14 },
+    { "id": "marcador-4",   "procedural": "marker:4",   "src": "", "position": [-0.1, 0, -0.3],    "size": [0.42, 0.42], "onFloor": true, "edge": 14 },
+
+    { "id": "detective",    "procedural": "detective",  "src": "", "position": [-4.3, 0, 2.1],     "size": [2.0, 3.9], "onFloor": true, "edge": 12, "flutter": { "type": "coat", "amp": 0.035, "speed": 1.3 }, "smoke": [0.955, 0.597, 0.08] },
+
+    { "id": "bombilla",     "procedural": "bulb",       "src": "", "position": [0.9, 3.25, 0.4],   "size": [0.9, 3.4], "edge": 8, "swing": { "amp": 5.5, "speed": 0.75 }, "light": { "type": "bulb", "offset": [0, -1.55, 0.05] } },
+
+    { "id": "cinta-a",      "procedural": "tape:a",     "src": "", "position": [0.6, -2.25, 3.4],  "size": [11.5, 0.4], "rotation": [0, 0, 4.5],  "edge": 6, "flutter": { "type": "tape", "amp": 0.16, "speed": 1.6 } },
+    { "id": "cinta-b",      "procedural": "tape:b",     "src": "", "position": [-0.4, -2.6, 4.3],  "size": [11.5, 0.4], "rotation": [0, 0, -3], "edge": 6, "flutter": { "type": "tape", "amp": 0.14, "speed": 1.35 } },
+
+    { "id": "marco",        "procedural": "frame",      "src": "", "position": [0, 0.15, 5.6],     "size": [11.8, 6.64], "edge": 14, "kind": "frame", "cast": false }
+  ]
+}

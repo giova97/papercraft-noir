@@ -1,0 +1,204 @@
+{
+ "title": "Prueba maniquíes",
+ "file": "MANIQUIES_PRUEBA",
+ "floorY": -3,
+ "render": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 1,
+  "fade": 0,
+  "fadeColor": "#0A0C08"
+ },
+ "grade": "mentecero",
+ "camera": {
+  "fov": 33,
+  "keys": [
+   {
+    "t": 0,
+    "pos": [
+     0,
+     0.2,
+     15
+    ],
+    "look": [
+     0,
+     -0.6,
+     -1
+    ]
+   },
+   {
+    "t": 1,
+    "pos": [
+     0,
+     0.2,
+     15
+    ],
+    "look": [
+     0,
+     -0.6,
+     -1
+    ]
+   }
+  ],
+  "sway": 0
+ },
+ "lights": {
+  "hemi": {
+   "sky": "#5b6650",
+   "ground": "#14140e",
+   "intensity": 0.6
+  },
+  "key": {
+   "color": "#d9e0cc",
+   "intensity": 60,
+   "position": [
+    5.5,
+    6.5,
+    11
+   ],
+   "target": [
+    -0.5,
+    -1,
+    -2
+   ],
+   "radius": 7
+  }
+ },
+ "overlay": {
+  "plate": "PRUEBA · MANIQUÍES",
+  "tag": "RECREACIÓN",
+  "lines": [],
+  "start": 0.2,
+  "wordGap": 0.3
+ },
+ "layers": [
+  {
+   "id": "pared",
+   "procedural": "garagewall",
+   "src": "",
+   "position": [
+    0,
+    1.2,
+    -4.6
+   ],
+   "size": [
+    26,
+    13
+   ],
+   "edge": 5
+  },
+  {
+   "id": "suelo",
+   "procedural": "garagefloor",
+   "src": "",
+   "position": [
+    0,
+    -3,
+    -0.2
+   ],
+   "size": [
+    26,
+    9.2
+   ],
+   "kind": "floor",
+   "edge": 0
+  },
+  {
+   "id": "m-pie",
+   "procedural": "maniqui:pie.corbata",
+   "src": "",
+   "position": [
+    -6.25,
+    0,
+    -1.0
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  },
+  {
+   "id": "m-camina",
+   "procedural": "maniqui:camina.corbata",
+   "src": "",
+   "position": [
+    -3.75,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  },
+  {
+   "id": "m-abajo",
+   "procedural": "maniqui:abajo.bufanda",
+   "src": "",
+   "position": [
+    -1.25,
+    0,
+    -1.0
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  },
+  {
+   "id": "m-manos",
+   "procedural": "maniqui:manos.ninguno",
+   "src": "",
+   "position": [
+    1.25,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  },
+  {
+   "id": "m-senala",
+   "procedural": "maniqui:senala.sombrero",
+   "src": "",
+   "position": [
+    3.75,
+    0,
+    -1.0
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  },
+  {
+   "id": "m-sentado",
+   "procedural": "maniqui:sentado.corbata",
+   "src": "",
+   "position": [
+    6.25,
+    0,
+    -0.5
+   ],
+   "size": [
+    1.7,
+    3.3
+   ],
+   "onFloor": true,
+   "edge": 8
+  }
+ ]
+}

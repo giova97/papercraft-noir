@@ -1,0 +1,56 @@
+{
+  "_info": "Caso Eliana Bigoni · Escena 01 · RECREACIÓN. Garaje del complejo residencial en Plano, Texas, la mañana del 12 de agosto de 2026. Sin personas reconocibles, sin cuerpos ni interior de la escena: se cuenta con el lugar, el carro blanco cerrado y la llegada de la policía. Datos: Vanguardia (18/08/2026) y El País Cali (20/08/2026).",
+  "title": "Caso Bigoni · E01",
+  "file": "BIGONI_F01_E01",
+  "floorY": -3,
+  "render": { "width": 1920, "height": 1080, "fps": 30, "duration": 8, "fade": 0.6, "fadeColor": "#0A0C08" },
+  "grade": "mentecero",
+  "camera": {
+    "fov": 33,
+    "keys": [
+      { "t": 0, "pos": [-2.4, 0.9, 13.4], "look": [-0.6, -1.7, -1.4] },
+      { "t": 8, "pos": [1.7, -0.7, 9.3],  "look": [1.9, -2.1, -1.2] }
+    ],
+    "sway": 0.06
+  },
+  "lights": {
+    "hemi": { "sky": "#5b6650", "ground": "#14140e", "intensity": 0.5 },
+    "key":  { "color": "#d9e0cc", "intensity": 55, "position": [5.5, 6.5, 11], "target": [-0.5, -1, -2], "radius": 7 },
+    "sun":  { "color": "#fff3d6", "intensity": 9, "position": [17, 8, -22], "target": [1.8, -3, 0.8], "radius": 3 }
+  },
+  "overlay": {
+    "plate": "PLANO, TEXAS · 12 AGO 2026",
+    "tag": "RECREACIÓN",
+    "lines": [
+      [ { "w": "POCO" }, { "w": "DESPUÉS" }, { "w": "DE" }, { "w": "LAS" }, { "w": "10:20 A.M.", "hl": true } ],
+      [ { "w": "LLEGÓ" }, { "w": "LA" }, { "w": "POLICÍA", "hl": true } ]
+    ],
+    "start": 1.1,
+    "wordGap": 0.3
+  },
+  "layers": [
+    { "id": "exterior",   "procedural": "daylight",   "src": "", "position": [6, 0.8, -7.5],  "size": [16, 10], "edge": 0, "cast": false, "receive": false, "glow": 0.9 },
+    { "id": "pared",      "procedural": "garagewall", "src": "", "position": [0, 1.2, -4.6],  "size": [26, 13], "edge": 5 },
+    { "id": "suelo",      "procedural": "garagefloor","src": "", "position": [0, -3, -0.2],   "size": [26, 9.2], "kind": "floor", "edge": 0 },
+
+    { "id": "carro-oscuro","procedural": "sedan:dark","src": "", "position": [-5.6, 0, -3.4], "size": [4.6, 1.75], "onFloor": true, "edge": 10 },
+    { "id": "columna-a",  "procedural": "pillar",     "src": "", "position": [-7.4, 0, -1.6], "size": [0.9, 6.7], "onFloor": true, "edge": 8 },
+    { "id": "columna-b",  "procedural": "pillar",     "src": "", "position": [5.2, 0, -2.6],  "size": [0.9, 6.7], "onFloor": true, "edge": 8 },
+
+    { "id": "carro-blanco","procedural": "sedan:white","src": "", "position": [0.4, 0, -1.2], "size": [5.0, 1.9], "onFloor": true, "edge": 12 },
+    { "id": "agente",     "procedural": "officer",    "src": "", "position": [-3.2, 0, 0.4],  "size": [0.95, 2.35], "onFloor": true, "edge": 10 },
+    { "id": "patrulla",   "procedural": "patrol",     "src": "", "position": [5.6, 0, 1.3],   "size": [5.0, 2.3], "onFloor": true, "edge": 12,
+      "light": [
+        { "type": "police-red",  "offset": [-0.06, 0.82, 0.25], "glowSize": 0.08 },
+        { "type": "police-blue", "offset": [0.55, 0.82, 0.25],  "glowSize": 0.08, "phase": 0.5 }
+      ] },
+
+    { "id": "tubo-a",     "procedural": "tube",       "src": "", "position": [-3.2, 3.4, -0.6], "size": [2.6, 0.9], "edge": 6, "cast": false, "swing": { "amp": 0.8, "speed": 0.4 },
+      "light": { "type": "tube", "offset": [0, -0.05, 0.1], "glow": false } },
+    { "id": "tubo-b",     "procedural": "tube",       "src": "", "position": [2.6, 3.4, -0.2],  "size": [2.6, 0.9], "edge": 6, "cast": false, "swing": { "amp": 0.6, "speed": 0.35 },
+      "light": { "type": "tube", "offset": [0, -0.05, 0.1], "glow": false, "phase": 0.37 } },
+
+    { "id": "cinta-a",    "procedural": "policetape:a","src": "", "position": [0.4, -2.2, 3.4], "size": [11.5, 0.4], "rotation": [0, 0, 4.5], "edge": 6, "flutter": { "type": "tape", "amp": 0.12, "speed": 1.2 } },
+    { "id": "cinta-b",    "procedural": "policetape:b","src": "", "position": [-0.6, -2.6, 4.3], "size": [11.5, 0.4], "rotation": [0, 0, -3], "edge": 6, "flutter": { "type": "tape", "amp": 0.1, "speed": 1.0 } }
+  ]
+}

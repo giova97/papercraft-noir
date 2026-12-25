@@ -1,0 +1,61 @@
+/*
+VOICE: cine negro de sobremesa, sobrio; la escena manda, la interfaz susurra.
+IDEA: una etiqueta de expediente y una tira de cinta de archivo sobre un diorama de papel.
+PICTURE: la escena 3D a pantalla completa.
+COLOUR and TYPE: negro tinta, papel crudo #e9e1cf, amarillo de pruebas #e0b12c; Special Elite + Oswald.
+LAYOUT: etiqueta arriba a la izquierda, barra de controles abajo, todo se apila en móvil.
+*/
+:root { --ink: #0b0b0d; --paper: #e9e1cf; --paper-dim: #bdb4a0; --yellow: #e0b12c; --red: #a3242a; color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; height: 100%; background: var(--ink); color: var(--paper); overflow: hidden; }
+body { font: 15px/1.4 "Special Elite", "Courier New", monospace; }
+#app { position: fixed; inset: 0; }
+#app canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+
+.tag {
+  position: fixed; top: clamp(12px, 3vw, 28px); left: clamp(12px, 3vw, 28px);
+  background: var(--paper); color: var(--ink); padding: 14px 18px 12px; max-width: min(360px, 70vw);
+  transform: rotate(-1.4deg); box-shadow: 0 10px 24px rgba(0,0,0,.55), 0 2px 0 rgba(0,0,0,.2);
+  clip-path: polygon(0 2%, 4% 0, 30% 1%, 60% 0, 96% 1%, 100% 0, 99% 40%, 100% 98%, 70% 100%, 35% 99%, 2% 100%, 0 70%);
+  opacity: 0; translate: 0 -12px; transition: opacity .9s ease .3s, translate .9s ease .3s;
+}
+body.ready .tag { opacity: 1; translate: 0 0; }
+.tag h1 { font: 500 clamp(26px, 4vw, 40px)/1.02 Oswald, Impact, sans-serif; margin: 2px 0 4px; letter-spacing: .01em; }
+.tag p { margin: 0; }
+.stamp { display: inline-block; color: var(--red); border: 2px solid var(--red); padding: 0 6px; font-size: 13px; transform: rotate(-3deg); }
+.shot { margin-top: 8px !important; font-size: 13px; color: #4a4438; }
+
+.bar {
+  position: fixed; left: 50%; bottom: clamp(10px, 2.4vw, 22px); translate: -50% 0;
+  display: flex; flex-wrap: wrap; gap: 8px 14px; justify-content: center; width: min(1240px, calc(100vw - 20px));
+  opacity: 0; transition: opacity .8s ease .9s;
+}
+body.ready .bar { opacity: 1; }
+.group { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; background: rgba(12,12,15,.62); padding: 6px; backdrop-filter: blur(6px); border: 1px solid rgba(233,225,207,.14); }
+button {
+  font: inherit; font-size: 13px; color: var(--paper); background: transparent; border: 1px solid rgba(233,225,207,.25);
+  min-height: 38px; padding: 5px 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+}
+button:hover { border-color: var(--paper); }
+button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+button[aria-pressed="true"] { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+button.accent[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); }
+button:disabled { opacity: .6; cursor: progress; }
+kbd { font: inherit; font-size: 11px; opacity: .6; }
+
+#loader { position: fixed; inset: 0; display: grid; place-content: center; gap: 14px; text-align: center; background: var(--ink); transition: opacity 1s ease; }
+#loader.done { opacity: 0; pointer-events: none; }
+.track { width: min(320px, 70vw); height: 4px; background: rgba(233,225,207,.15); }
+#load-bar { height: 100%; background: var(--yellow); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
+#load-label { margin: 0; color: var(--paper-dim); font-size: 14px; }
+
+@media (max-width: 600px) {
+  .tag { padding: 10px 12px; }
+  .bar { gap: 6px; }
+  .group { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; max-width: 100%; scrollbar-width: none; }
+  .group button { flex: none; }
+  .shot { display: none; }
+  button { min-height: 44px; padding: 6px 10px; font-size: 13px; }
+  kbd { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .tag, .bar, #loader { transition: none; } }

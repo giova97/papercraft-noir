@@ -1,0 +1,18 @@
+{
+  "_info": "Prompts para generar los recortes con fal. Cada clave es el id de una capa de public/scene.json. Edita los textos a tu gusto; todo debe ser ficticio (sin personas ni casos reales).",
+  "models": {
+    "image": "fal-ai/flux/dev",
+    "removeBackground": "fal-ai/birefnet"
+  },
+  "style": "single flat papercraft cutout made of layered matte paper, film noir palette (charcoal, slate blue, muted brass, off-white), soft studio light, centered, isolated on a plain white background, no text, no watermark, fictional",
+  "layers": {
+    "detective":  { "prompt": "silhouette of a fictional detective seen from behind in a long trench coat and fedora hat, holding a cigarette at his side", "size": { "width": 768, "height": 1408 } },
+    "escritorio": { "prompt": "old wooden office desk from the 1940s with a green banker's lamp, a typewriter and a stack of manila folders, front view", "size": { "width": 1408, "height": 896 } },
+    "silla":      { "prompt": "wooden chair knocked over lying on its back, side view", "size": { "width": 1152, "height": 832 } },
+    "archivador": { "prompt": "metal filing cabinet with four drawers, one drawer slightly open with a folder sticking out, front view", "size": { "width": 704, "height": 1152 } },
+    "perchero":   { "prompt": "standing wooden coat rack with a hanging trench coat and a fedora hat", "size": { "width": 640, "height": 1472 } },
+    "tablon":     { "prompt": "detective cork board with pinned anonymous photos of faceless silhouettes, a torn newspaper clipping and a map connected by red string", "size": { "width": 1344, "height": 960 } },
+    "reloj":      { "prompt": "round vintage wall clock with cracked glass, stopped at 2:14", "size": { "width": 1024, "height": 1024 } },
+    "bombilla":   { "prompt": "hanging metal lamp shade with a glowing bulb on a long black cord, front view", "size": { "width": 512, "height": 1536 } }
+  }
+}
