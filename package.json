@@ -9,7 +9,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "fal:generate": "node scripts/fal-generate.mjs",
-    "render": "node scripts/render.mjs"
+    "render": "node scripts/render.mjs",
+    "check:camera": "node scripts/check-camera.mjs",
+    "mix:audio": "node scripts/mix-audio.mjs"
   },
   "dependencies": {
     "three": "0.187.0"

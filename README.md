@@ -69,3 +69,17 @@ rellena `src` en `scene.json`. También puedes poner a mano cualquier PNG transp
 Para añadir una capa nueva, copia una entrada en `scene.json` con otro `id`, ajusta
 `position` (x, y, z; el suelo está en y = -3, `onFloor: true` la apoya sola) y `size`,
 y pon su PNG en `src`.
+
+## Verificar la cámara y mezclar el audio
+
+- `npm run check:camera -- bigoni-e01` mide, fotograma a fotograma, la velocidad de giro de la
+  cámara (límite 10 °/s; 30 °/s en un tramo con `--circle INICIO FIN` o `camera.circle: [ini, fin]`
+  en el JSON), los giros bruscos y los empujones de velocidad. Código de salida 1 si algo pasa
+  el límite. Usa la misma curva y el mismo `sway` que `render.js`, sin abrir Chrome.
+- `npm run mix:audio -- voz.wav ambiente.wav salida.wav` baja el ambiente (lluvia, mar, música)
+  justo cuando entra la voz y lo sube en los huecos, con un solo comando de FFmpeg
+  (`sidechaincompress`). Ajustes por variables de entorno: `DUCK_THRESHOLD`, `DUCK_RATIO`,
+  `DUCK_ATTACK_MS`, `DUCK_RELEASE_MS`.
+
+Ambas ideas y sus umbrales vienen de [nocodehack/film-director](https://github.com/nocodehack/film-director)
+(Apache 2.0); el código está reescrito en JS. Ver `NOTICE-film-director.md`.
